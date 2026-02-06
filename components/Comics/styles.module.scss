@@ -1,0 +1,328 @@
+.comics {
+	margin: 64px 0 128px 0;
+
+	&__container {
+		max-width: 1310px;
+		margin: 0 auto;
+		padding: 0 10px;
+	}
+
+	&__inner {
+		display: flex;
+		flex-direction: column;
+		margin-bottom: 92px;
+	}
+
+	&__title {
+		display: flex;
+		justify-content: center;
+		padding-bottom: 64px;
+	}
+
+	&__title h1 {
+		font-size: 32px;
+		font-weight: 700;
+		font-family: var(--palatino-linotype-font);
+		color: var(--background-blue-color);
+		border-bottom: 2px solid var(--background-blue-color);
+	}
+
+	&__info {
+		max-width: 1199px;
+		margin: 0 auto;
+		padding-bottom: 32px;
+		display: flex;
+		gap: 10px;
+
+    & p {
+			font-size: 26px;
+			font-family: var(--palatino-linotype-font);
+    }
+
+		.info__text {
+			width: 588px;
+			font-size: 26px;
+			font-family: var(--palatino-linotype-font);
+		}
+
+		.comics__img {
+			display: flex;
+			width: 588px;
+			height: 308px;
+			border-radius: 20px;
+		}
+
+		.comics__img img {
+			width: 100%;
+			object-fit: cover;
+		}
+	}
+
+	&__wrapper {
+		max-width: 1289px;
+		margin: 0 auto;
+		padding-bottom: 104px;
+	}
+
+	&__cards {
+		display: flex;
+		justify-content: center;
+		gap: 25px;
+		font-family: var(--mulish-font);
+	}
+	.mySliderWrapper {
+		display: flex;
+		justify-content: center;
+		position: relative;
+	}
+
+	.mySwiper {
+		max-width: 1199px;
+		align-items: center;
+	}
+
+	&__card {
+		max-width: 383px;
+		height: 576px;
+		margin-bottom: 26px;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+
+		.card__image {
+			width: 383px;
+			height: 383px;
+			border-radius: 20px;
+		}
+
+		.card__date {
+			text-align: center;
+			padding-top: 8px;
+			padding-bottom: 7px;
+			font-size: 18px;
+		}
+
+		.card__title {
+			padding: 16px 0;
+			font-size: 24px;
+			font-weight: 500;
+		}
+		.card__info {
+			margin-bottom: 0;
+			margin-top: auto;
+		}
+
+		.card__date {
+			margin-left: 0;
+			margin-bottom: 10px;
+			text-align: left;
+		}
+
+		.card__btn {
+			padding: 10px 40px;
+			font-size: 18px;
+
+			font-family: var(--mulish-font);
+			background-color: var(--background-yellow-color);
+			border: none;
+			cursor: pointer;
+			border-radius: 20px;
+		}
+	}
+
+	.card__btn:hover {
+		transition: background 0.2s ease-in;
+		background-color: var(--background-orange-color);
+	}
+
+	&__pagination {
+		display: flex;
+		justify-content: center;
+	}
+
+	&__dot {
+		background-color: var(--light-grey-text-color);
+		display: inline-block;
+		border-radius: 50%;
+		width: 19px;
+		height: 19px;
+		border: none;
+		cursor: pointer;
+		margin: 0 8px;
+		transition: background 0.3s;
+	}
+
+	&__dot:first-child {
+		background-color: var(--background-yellow-color);
+	}
+}
+
+@media only screen and (max-width: 1250px) {
+	.comics {
+		&__container {
+			max-width: 1000px;
+		}
+
+		&__inner {
+			margin-bottom: 128px;
+		}
+
+		&__info {
+			max-width: 940px;
+			margin: auto;
+			grid-template-columns: 2fr 1fr;
+
+			.info__text {
+				padding: 0 35px 36px 16px;
+				font-size: 26px;
+			}
+
+			.comics__img {
+				width: 380px;
+				height: 323px;
+			}
+
+			.comics__img img {
+				width: 100%;
+			}
+		}
+
+		&__wrapper {
+			max-width: 940px;
+			padding-bottom: 130px;
+		}
+
+		&__cards {
+			gap: 20px;
+		}
+		.mySwiper {
+			max-width: 940px;
+			align-items: center;
+		}
+
+		&__card {
+			max-width: 300px;
+
+			.card__image {
+				max-width: 300px;
+			}
+
+			.card__date {
+				text-align: center;
+				padding-top: 13px;
+				padding-bottom: 8px;
+				font-size: 18px;
+			}
+
+			.card__description {
+				padding: 0 16px 16px 16px;
+				font-size: 18px;
+			}
+
+			.btn__container {
+				display: flex;
+				justify-content: center;
+				padding-bottom: 24px;
+			}
+
+			.card__btn {
+				padding: 10px 40px;
+				font-size: 18px;
+				border: none;
+				cursor: pointer;
+				border-radius: 20px;
+			}
+		}
+	}
+}
+
+@media only screen and (max-width: 999px) {
+	.comics {
+		.mySwiper {
+			max-width: 320px;
+		}
+	}
+}
+
+@media only screen and (max-width: 940px) {
+	.comics {
+		&__container {
+			max-width: 360px;
+			padding: 0;
+		}
+
+		&__title {
+			padding-bottom: 32px;
+		}
+
+		&__info {
+			max-width: 328px;
+			max-height: 100%;
+			display: flex;
+			flex-direction: column-reverse;
+
+			.info__text {
+				padding: 32px 0 16px 8px;
+				width: 320px;
+				font-size: 18px;
+				font-weight: 700;
+				line-height: 24px;
+			}
+
+			.comics__img {
+				width: 328px;
+				height: 215px;
+			}
+
+			.comics__img img {
+				width: 100%;
+			}
+		}
+
+		&__wrapper {
+			max-width: 328px;
+			padding-bottom: 65px;
+		}
+
+		&__cards {
+			gap: 20px;
+		}
+
+		.mySwiper {
+			max-width: 320px;
+		}
+
+		&__card {
+			max-width: 300px;
+			height: 498px;
+
+			.card__image {
+				max-width: 320px;
+			}
+
+			.card__date {
+				text-align: center;
+				padding-top: 9px;
+				padding-bottom: 8px;
+				font-size: 18px;
+			}
+
+			.card__description {
+				padding: 0 16px 16px 16px;
+				font-size: 18px;
+				font-weight: 500;
+			}
+
+			.btn__container {
+				display: flex;
+				justify-content: center;
+				padding-bottom: 24px;
+			}
+
+			.card__btn {
+				padding: 10px 40px;
+				font-size: 18px;
+			}
+		}
+	}
+}

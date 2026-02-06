@@ -1,0 +1,25 @@
+@import '@/scss/mixin.module.scss';
+
+.map {
+	position: relative;
+	margin-bottom: 64px;
+
+	&__imgMap {
+		z-index: 0;
+	}
+	&__point {
+		position: absolute;
+	}
+}
+
+@media screen and (max-width: 1160px) {
+	.map {
+		margin-bottom: 47px;
+	}
+}
+
+@media screen and (max-width: 550px) {
+	.map {
+		display: none;
+	}
+}

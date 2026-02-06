@@ -1,0 +1,154 @@
+.new {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: var(--section-content-max-width);
+	width: 100%;
+	margin: 50px auto 0px auto;
+
+	&__date {
+		color: var(--background-black-color);
+		font-size: 18px;
+		font-weight: 400;
+		line-height: 22.59px;
+		text-align: left;
+		margin-bottom: 16px;
+		font-family: var(--mulish-font);
+		align-self: flex-start;
+	}
+
+	&__title {
+		font-family: var(--palatino-linotype-font);
+		margin: 30px 0;
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		text-align: start;
+		align-self: flex-start;
+		color: var(--background-black-color);
+		margin: 0 0 64px 0;
+	}
+
+	&__imageContainer_image {
+    width: 100%;
+    margin: 0 auto;
+	}
+	&__text {
+		margin-bottom: 20px;
+	}
+
+	&__text p {
+		color: var(--background-black-color);
+		font-size: 24px;
+		font-weight: 500;
+		line-height: 30.12px;
+		text-align: left;
+		font-family: var(--mulish-font);
+		margin-top: 30px;
+		max-width: 1200px;
+		// word-break: break-all;
+	}
+
+  &__text blockquote {
+    border-left: 5px solid #ccc;
+    margin: 20px 0 0;
+    padding: 20px;
+
+    & p {
+      margin-top: 0;
+      color: #555;
+      font-style: italic;
+    }
+  }
+
+  &__text a {
+    font-family: var(--mulish-font);
+		font-size: 24px;
+		font-weight: 500;
+		line-height: 30.12px;
+		color: var(--background-blue-color);
+  }
+
+	&__video {
+		width: 792px;
+		height: 462px;
+		max-width: 800px;
+		display: flex;
+		justify-content: center;
+		margin: 128px 0 128px 0;
+
+		img {
+			width: 100%;
+			height: auto;
+		}
+	}
+
+	.mySliderWrapper {
+		display: flex;
+		position: relative;
+		width: 100%;
+		max-width: 1200px;
+		margin-bottom: 50px;
+		gap: 36px;
+    min-height: 0;
+	}
+
+  .mySwiper {
+    max-width: 792px;
+  }
+}
+
+@media screen and (max-width: 1400px) {
+	.new {
+		max-width: 940px;
+		margin: 64px auto 0px auto;
+		align-items: center;
+		padding: 0 10px;
+
+		&__video {
+			width: 620px;
+			height: 440px;
+		}
+	}
+}
+
+@media screen and (max-width: 980px) {
+	.new {
+		max-width: clamp(600px, 89vw, 980px);
+		padding: 0 10px;
+
+		&__video {
+			width: 620px;
+			height: 440px;
+		}
+	}
+}
+
+@media screen and (max-width: 650px) {
+	.new {
+		max-width: clamp(320px, 84vw, 650px);
+		margin: 0 auto;
+		margin-top: 32px;
+		justify-content: center;
+
+		&__title {
+			margin: 0 0 32px 0;
+		}
+
+		&__text p {
+			font-size: 18px;
+			line-height: 22.59px;
+			margin: 0;
+		}
+
+		&__video {
+			width: 320px;
+			height: 225px;
+			margin: 128px 0 47px 0;
+		}
+
+    .mySwiper {
+      max-width: 100%;
+    }
+	}
+}

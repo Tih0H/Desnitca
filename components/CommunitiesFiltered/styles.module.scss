@@ -1,0 +1,22 @@
+@import '../../scss/mixin.module.scss';
+
+.communityGroup {
+	margin-bottom: 2rem;
+}
+
+.groupTitle {
+	font-family: var(--mulish-font);
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 30.12px;
+	text-align: left;
+	text-underline-position: from-font;
+	text-decoration-skip-ink: none;
+	margin: 32px auto 20px 0;
+}
+
+.groupCommunities {
+	font-family: var(--mulish-font);
+	display: flex;
+	flex-wrap: wrap;
+}

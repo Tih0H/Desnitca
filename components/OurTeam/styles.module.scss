@@ -1,0 +1,46 @@
+.team {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+	background-color: var(--background-light-blue-color);
+	padding: 20px 10px 24px;
+	font-family: var(--mulish-font);
+	box-sizing: border-box;
+	overflow: hidden;
+
+	&__title {
+		font-family: var(--palatino-linotype-font);
+		color: var(--background-blue-color);
+		border-bottom: 2px solid var(--background-blue-color);
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		text-align: center;
+		margin-bottom: 64px;
+	}
+}
+
+@media screen and (width <=1000px) {
+	.team {
+		padding: 62px 10px 20px;
+	}
+}
+
+@media screen and (max-width: 465px) {
+	.team {
+		transition: background 0.2s ease-in-out;
+		background-color: transparent;
+		gap: 32px;
+		padding: 47px 10px 56px;
+	}
+}
+
+@media screen and (max-width: 465px) and (-webkit-min-device-pixel-ratio: 2) {
+	.team {
+		transition: background 0.2s ease-in-out;
+		background-color: transparent;
+		gap: 32px;
+		padding: 47px 10px 56px;
+	}
+}

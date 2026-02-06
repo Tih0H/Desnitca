@@ -1,0 +1,244 @@
+@import '../../../scss/mixin.module.scss';
+
+$duration: 0.8s;
+
+.navButtonsDefault {
+	position: absolute;
+	bottom: 0px;
+	margin: 0 auto;
+	width: 780px;
+	height: 36px;
+	display: flex;
+	justify-content: space-between;
+}
+
+.navButtonWrapperDefault {
+	width: 25px;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	position: absolute;
+	bottom: 0;
+
+	&_prev {
+		left: 209px;
+	}
+
+	&_next {
+		right: 209px;
+	}
+}
+
+.navButtonWrapperSideType {
+	width: 25px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding-bottom: 68px;
+}
+
+.navButtonDefault {
+	@include arrowSlidePagination;
+	width: 25px;
+	height: 36px;
+	padding: 0;
+	border: none;
+	z-index: 3;
+
+	&:disabled {
+		fill: var(--background-grey-color);
+		color: var(--background-grey-color);
+	}
+}
+
+.arrowPrevDefault {
+	width: 25px;
+	height: 36px;
+}
+
+.arrowNextDefault {
+	width: 25px;
+	height: 36px;
+	transform: rotate(180deg);
+}
+
+.navigation {
+	padding-bottom: 68px;
+	--swiper-pagination-inactive-color: var(--background-grey-color);
+	--swiper-pagination-color: #ffd670;
+	--swiper-pagination-bullet-horizontal-gap: 4px;
+	--swiper-pagination-bullet-size: 19px;
+	--swiper-pagination-bullet-inactive-opacity: 0.03;
+	--swiper-pagination-bottom: 5.8px;
+	--swiper-navigation-size: 36px;
+	// --swiper-navigation-top-offset: calc(100% - 18px);
+}
+
+.customPagination {
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+
+.bullet {
+	@include dote;
+
+	&.active {
+		background-color: #ffd670;
+	}
+}
+
+.navButtonSideArrowsPrev {
+	@include arrowSlidePagination;
+	z-index: 2;
+	// margin-right: 30px;
+	position: absolute;
+	top: calc(50% - 27px - 32px);
+	left: 0;
+	width: 25px;
+	height: 36px;
+	padding: 0;
+	border: none;
+
+	&:disabled {
+		fill: var(--background-grey-color);
+		color: var(--background-grey-color);
+	}
+}
+
+.navButtonSideArrowsNext {
+	@include arrowSlidePagination;
+	z-index: 2;
+	position: absolute;
+	top: calc(50% - 27px - 32px);
+	right: 0;
+	width: 25px;
+	height: 36px;
+	padding: 0;
+	border: none;
+
+	&:disabled {
+		fill: var(--background-grey-color);
+		color: var(--background-grey-color);
+	}
+}
+
+.navButtonsTimetable {
+	margin: 0;
+	width: 100%;
+	height: 70px;
+	display: flex;
+	justify-content: space-between;
+
+	&_even {
+		width: 768px;
+	}
+
+	&__buttonWrapper {
+		margin: 0 auto;
+		display: flex;
+		gap: 22.5px;
+		align-items: center;
+
+		&_hidden {
+			display: none;
+		}
+	}
+}
+
+.navButtonTimetable {
+	width: 70px;
+	height: 70px;
+	padding: 0;
+	border: none;
+	border-radius: 50%;
+	display: flex;
+	background-color: var(--background-light-blue-color);
+	cursor: pointer;
+}
+
+.NavTextTimetable {
+	font-family: var(--mulish-font);
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 25.2px;
+	text-align: left;
+}
+
+.arrowPrevTimetable {
+	padding: 23px;
+	width: 24px;
+	height: 24px;
+	transform: rotate(180deg);
+}
+
+.arrowNextTimetable {
+	padding: 23px;
+	width: 24px;
+	height: 24px;
+}
+
+@media screen and (min-width:670px) and (max-width: 1000px) {
+  .navButtonsDefault {
+    width: 100%;
+  }
+
+  .navButtonWrapperDefault {
+
+    &_prev {
+      left: 79px;
+    }
+
+		&_next {
+			right: 79px;
+		}
+	}
+
+	// .navButtonDefault {
+	// 	display: none;
+	// }
+
+	.navButtonsTimetable {
+		&_even {
+			width: 100%;
+		}
+	}
+}
+
+@media screen and (max-width: 669px) {
+	.navButtonsDefault {
+		width: 100vw;
+		margin: 0 auto 0 0;
+		display: none;
+	}
+}
+
+@media screen and (max-width: 599px) {
+	.navButtonsDefault {
+    width: 100vw;
+    margin: 0 auto 0 0;
+  }
+
+  .navButtonDefault {
+    display: none;
+  }
+
+	.navButtonTimetable {
+		width: 48px;
+		height: 48px;
+	}
+
+	.NavTextTimetable {
+		font-size: 14px;
+	}
+
+	.arrowPrevTimetable {
+		padding: 12px;
+	}
+
+	.arrowNextTimetable {
+		padding: 12px;
+	}
+}

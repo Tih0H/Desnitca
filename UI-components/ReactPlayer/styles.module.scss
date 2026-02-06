@@ -1,0 +1,42 @@
+.player {
+  opacity: 1;
+
+  &__play {
+    border: none;
+    background-color: transparent;
+  }
+
+  &__icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    fill: none;
+  }
+
+}
+
+@media (hover: hover) {
+  .player {
+
+    &:hover {
+      opacity: 0.7;
+      transition: ease-in 0.2s;
+    }
+
+    &__play:hover {
+      background-color: transparent;
+    }
+
+    &__icon:hover circle {
+      fill: #70a9ff;
+    }
+
+    &__icon:hover path {
+      fill: #70a9ff;
+      stroke: #f2f6f8;
+      transition: ease-in 0.3s;
+    }
+
+  }
+}

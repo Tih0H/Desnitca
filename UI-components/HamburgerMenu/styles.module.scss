@@ -1,0 +1,239 @@
+.hamburger {
+	display: flex;
+	width: 48px;
+	height: 100%;
+	cursor: pointer;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	z-index: 100;
+
+	&__containerButton {
+		display: block;
+		background-color: rgba(0, 0, 255, 0);
+		height: 65px;
+		width: 48px;
+		row-gap: 12px;
+		transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+		border: none;
+		cursor: pointer;
+	}
+
+	&__button::before {
+		content: '';
+		top: -5px;
+		margin-top: -8px;
+	}
+
+	&__button::after {
+		content: '';
+		bottom: -12px;
+		margin-top: 8px;
+	}
+	&__menuFixed {
+		display: flex;
+		flex-direction: column;
+		position: fixed;
+		width: 100%;
+		left: 0;
+		right: 0;
+		top: 0;
+		z-index: 100;
+		background-color: var(--background-grey-color);
+	}
+
+	&__menu {
+		display: flex;
+		flex-direction: column;
+		position: absolute;
+		z-index: 100;
+		top: 0;
+		left: 0;
+		right: 0;
+		background-color: var(--background-grey-color);
+		width: 100vw;
+	}
+
+	&__wrapper {
+		padding: 20px 0px 137px 0px;
+	}
+
+	&__closeBtn {
+		background-color: inherit;
+		cursor: pointer;
+		border: none;
+		text-align: end;
+		position: absolute;
+		top: 25px;
+		right: 20px;
+	}
+
+	&__links {
+		padding-top: 99px;
+		padding-left: 25px;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 16px;
+	}
+
+	&__dropMenu {
+		cursor: pointer;
+	}
+
+	&__aboutUsWrapper:hover &__aboutUs,
+	&__aboutUsWrapper:hover &__icon {
+		color: var(--background-orange-color);
+	}
+
+	&__aboutUs {
+		font-size: 18px;
+		font-weight: 700;
+		font-family: var(--palatino-linotype-font);
+		color: var(--background-black-color);
+	}
+
+	&__icon {
+		position: relative;
+		top: 4px;
+		left: 7px;
+		width: 14px;
+		height: 14px;
+		color: var(--background-black-color);
+		fill: none;
+	}
+
+	&__dropDown {
+		padding-left: 40px;
+		padding-bottom: 16px;
+		padding-top: 16px;
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+	}
+
+	&__dropDownItem {
+		font-size: 18px;
+		font-weight: 700;
+		font-family: var(--palatino-linotype-font);
+		color: var(--background-black-color);
+	}
+
+	&__dropDownLink {
+		font-family: var(--palatino-linotype-font);
+		font-size: 18px;
+		font-weight: 700;
+		text-align: center;
+		color: var(--text-color);
+		transition: color 0.2s ease-out;
+		text-decoration: none;
+		&:hover {
+			color: var(--background-orange-color);
+		}
+	}
+
+	&__link {
+		font-size: 18px;
+		font-family: var(--palatino-linotype-font);
+		color: var(--main-text-color);
+		text-wrap: nowrap;
+		text-align: center;
+		font-weight: 700;
+		border-bottom: 1px solid transparent;
+		transition: all 0.2s ease-in;
+		&:hover {
+			color: var(--background-orange-color);
+		}
+	}
+
+	&__infoWrapper {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	&__social {
+		margin: 64px 0 59px 0;
+		display: grid;
+		gap: 36px;
+		align-items: center;
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	&__contacts {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		grid-template-rows: repeat(2, 1fr);
+		row-gap: 15px;
+		column-gap: 56px;
+		width: 320px;
+	}
+
+	&__address {
+		grid-row: 1/1;
+		grid-column: 1/3;
+		font-size: 14px;
+		font-weight: 500;
+		font-family: var(--mulish-font);
+	}
+
+	&__phone {
+		font-size: 14px;
+		font-weight: 500;
+		font-family: var(--mulish-font);
+	}
+
+	&__mail {
+		font-size: 14px;
+		font-weight: 500;
+		font-family: var(--mulish-font);
+	}
+
+	@keyframes start-animation {
+		0% {
+			bottom: -2px;
+		}
+
+		75% {
+			bottom: -40%;
+			fill: var(--background-white-color);
+		}
+
+		85% {
+		}
+
+		100% {
+			bottom: -2px;
+			fill: var(--background-white-color);
+			transform: rotateX(180deg);
+		}
+	}
+
+	@keyframes end-animation {
+		0% {
+			bottom: -2px;
+		}
+
+		75% {
+			bottom: 25%;
+			fill: var(--background-white-color);
+		}
+
+		85% {
+		}
+
+		100% {
+			bottom: -2px;
+			fill: var(--background-white-color);
+			transform: rotateX(180deg);
+		}
+	}
+
+	.start_animation {
+		animation: start-animation 0.6s forwards;
+	}
+
+	.end_animation {
+		animation: end-animation 0.6s reverse;
+	}
+}

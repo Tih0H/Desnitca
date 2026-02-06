@@ -1,0 +1,139 @@
+@import '../../scss/mixin.module.scss';
+
+.video {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	justify-content: center;
+	max-width: var(--body-content-max-width);
+	margin: 60px auto 128px;
+
+	&__wrapper {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		max-width: var(--section-content-max-width);
+		margin: 0 auto;
+		padding: 0 10px;
+	}
+
+	&__loading {
+		min-height: 700px;
+	}
+
+	&__title {
+		font-family: var(--palatino-linotype-font);
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		text-align: center;
+		color: var(--background-blue-color);
+		border-bottom: 2px solid var(--background-blue-color);
+		margin-bottom: 64px;
+	}
+
+	&__playlists {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: 50px;
+		margin-bottom: 65px;
+	}
+
+	&__description {
+		font-family: var(--mulish-font);
+		font-size: 18px;
+		font-weight: 500;
+		line-height: 23px;
+	}
+}
+
+.playlist {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+
+	&__title {
+		width: 100%;
+		min-height: 70px;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		font-family: var(--palatino-linotype-font);
+		font-size: 26px;
+		font-weight: 400;
+		line-height: 35.08px;
+		text-align: center;
+		background-color: var(--background-grey-color);
+		color: var(--orange-text-color);
+		border-radius: 20px 20px 0 0;
+		margin-bottom: 28px;
+	}
+
+	&__button {
+		@include button-link;
+		padding: 10px 40px;
+		margin: 32px 0 15px;
+	}
+}
+
+@media (hover: hover) {
+	.playlist {
+		&__button:hover {
+			@include hover-button;
+		}
+
+		&__button:active {
+			@include active-button;
+		}
+	}
+}
+
+@media screen and (max-width: 1250px) {
+	.video {
+		max-width: 1250px;
+		width: 100%;
+
+		&__wrapper {
+			max-width: calc(100vw - 60px);
+		}
+
+		&__playlists {
+			margin-bottom: 125px;
+		}
+	}
+
+	.playlist {
+		&__title {
+			margin-bottom: 61px;
+		}
+	}
+}
+
+@media screen and (max-width: 669px) {
+	.video {
+		margin: 10px 0 208px;
+		&__wrapper {
+			max-width: calc(100vw - 40px);
+		}
+
+		&__title {
+			margin-bottom: 35px;
+		}
+
+		&__playlists {
+			margin-bottom: 130px;
+		}
+	}
+
+	.playlist {
+		&__title {
+			padding: 10px 20px;
+			box-sizing: border-box;
+		}
+	}
+}

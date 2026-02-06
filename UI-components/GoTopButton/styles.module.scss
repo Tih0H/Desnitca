@@ -1,0 +1,58 @@
+.wrapper {
+  position: fixed;
+	right: 50px;
+  bottom: 50px;
+	// bottom: 423px;
+	z-index: 1000;
+	display: flex;
+	flex-direction: row-reverse;
+	width: auto;
+  height: auto;
+	align-items: center;
+	box-sizing: border-box;
+  justify-content: center;
+
+	&__upButton {
+		width: 70px;
+		height: 70px;
+		border: transparent;
+		border-radius: 100%;
+		box-shadow: 0 4px 17px 0 rgba(0, 0, 0, 0.6);
+		background: url('../../public/icons/up-button-arrow.svg') no-repeat center;
+	}
+}
+
+@media only screen and (max-width: 1000px) {
+	.wrapper {
+    right: 30px;
+    bottom: 30px;
+	  // bottom: 250px;
+		&__upButton {
+			width: 59px;
+			height: 59px;
+		}
+	}
+}
+
+@media only screen and (max-width: 600px) {
+	.wrapper {
+    right: 20px;
+    bottom: 20px;
+    // bottom: 150px;
+		&__upButton {
+			width: 55px;
+			height: 55px;
+		}
+	}
+}
+
+@media (hover: hover) {
+	.wrapper {
+		&__upButton:hover {
+			cursor: pointer;
+			box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+			transition: all 0.3s ease-out;
+			background-color: var(--background-blue-color);
+		}
+	}
+}

@@ -1,0 +1,83 @@
+@import '../../scss/mixin.module.scss';
+
+.social {
+	max-width: 340px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+	&__title {
+		font-family: var(--mulish-font);
+		font-size: 18px;
+		margin-bottom: 22px;
+
+		&_videoOpen {
+			display: none;
+		}
+	}
+
+	&__links {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		gap: 16px;
+	}
+
+	&__img {
+		height: 22px;
+	}
+
+	&__li_noFooter {
+		height: 32px;
+	}
+
+	&_videoOpen {
+		margin: 0;
+	}
+
+	&_small {
+		display: none;
+	}
+}
+
+@media screen and (max-width: 800px) {
+	.social {
+		width: 259px;
+
+		&_big {
+			display: none;
+		}
+
+		&_small {
+			display: flex;
+		}
+
+		&__title {
+			font-size: 12px;
+		}
+	}
+}
+@media screen and (max-width: 669px) {
+	.social {
+		&__links_grid {
+			display: grid;
+			row-gap: 16px;
+			column-gap: 10px;
+			grid-template-columns: repeat(3, 1fr);
+			justify-content: center;
+			grid-row: auto;
+		}
+
+		&__li_big {
+			width: 100%;
+			grid-column: 1 / 4;
+		}
+
+		&__link {
+			display: block;
+			height: 32px;
+		}
+	}
+}

@@ -1,0 +1,131 @@
+@import '../../scss/mixin.module.scss';
+
+.timetable {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+	// width: 100%;
+  margin: 0 auto;
+	width: var(--body-content-width);
+	background-color: var(--background-light-blue-color);
+
+	&__title {
+		display: flex;
+		justify-content: center;
+		margin: 32px 0 64px 0;
+	}
+
+	.title__h1 {
+		display: block;
+		border-bottom: 2px solid var(--background-blue-color);
+		font-family: var(--palatino-linotype-font);
+		font-size: 32px;
+		font-weight: 700;
+		color: var(--background-blue-color);
+	}
+
+  &__list {
+    width: calc(100% - 2*30px);
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+}
+
+.btn__wrapper {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 32px;
+}
+
+.btn__link {
+	@include button-link;
+	padding: 10px 40px;
+}
+
+@media (hover: hover) {
+	.btn__link:hover {
+		@include hover-button;
+	}
+	.btn__link:active {
+		@include active-button;
+	}
+}
+
+@media screen and (min-width: 626px) and (max-width: 1000px) {
+	.timetable {
+
+    &__list {
+      width: calc(100% - 2*30px);
+      margin: 0 auto;
+    }
+
+		&__title {
+			margin: 64px 33px 64px 0;
+		}
+
+		.btn__wrapper {
+			margin-bottom: 64px;
+		}
+	}
+}
+
+@media screen and (max-width: 626px) {
+	.timetable {
+
+		&__title {
+			margin: 64px 43px 32px 34px;
+		}
+
+		.title__h1 span {
+			display: flex;
+			justify-content: center;
+		}
+
+    &__list {
+      width: 100%;
+      margin: 0 auto;
+    }
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.timetable {
+
+    &__list {
+      width: 100%;
+      margin: 0 auto;
+    }
+	}
+}
+
+@media screen and (max-width: 360px) {
+	.timetable {
+
+		.btn__link {
+			padding: 8px 40px;
+			font-size: 14px;
+		}
+
+    &__list {
+      width: 100%;
+      margin: 0 auto;
+    }
+	}
+}
+
+
+@media screen and (max-width: 360px) and (-webkit-min-device-pixel-ratio: 2) {
+	.timetable {
+
+		.btn__link {
+			padding: 8px 40px;
+			font-size: 14px;
+		}
+
+    &__list {
+      width: 100%;
+      margin: 0 auto;
+    }
+	}
+}

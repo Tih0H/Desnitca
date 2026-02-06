@@ -1,0 +1,62 @@
+@import '../../scss/mixin.module.scss';
+
+.video {
+	max-width: var(--section-content-max-width);
+  width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin: 79px auto 0;
+
+	&__title {
+		font-family: var(--palatino-linotype-font);
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		text-align: center;
+		color: var(--background-blue-color);
+		border-bottom: 2px solid var(--background-blue-color);
+		margin-bottom: 80px;
+	}
+
+	&__content {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	&__button {
+		@include button-link;
+		padding: 10px 40px;
+		margin: 32px 0 15px;
+	}
+}
+
+@media (hover: hover) {
+	.video {
+		&__button:hover {
+			@include hover-button;
+		}
+
+		&__button:active {
+			@include active-button;
+		}
+	}
+}
+
+@media screen and (max-width: 1240px) {
+	.video {
+		margin: 79px 0 0 0;
+		max-width: calc(100vw - 60px);
+	}
+}
+
+@media screen and (max-width: 1000px) {
+	.video {
+		margin: 64px auto 0;
+		max-width: calc(100vw - 40px);
+	}
+}

@@ -1,0 +1,208 @@
+@import '../../../scss/mixin.module.scss';
+
+.excursion__cards {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	gap: 25px;
+	font-size: 18px;
+	padding-bottom: 95px;
+	font-family: var(--mulish-font);
+	.slider__card {
+		display: block;
+	}
+	.card {
+		display: flex;
+		gap: 25px;
+		padding: 77px 0 75px 0;
+		justify-content: center;
+
+		&__hideTitle {
+			display: none;
+			word-break: normal;
+		}
+		&__subTitle {
+			display: flex;
+			gap: 20px;
+		}
+
+		&__title {
+			padding: 15px 44px 10px 10px;
+			background-color: var(--background-yellow-color);
+			font-size: 23px;
+			font-weight: 600;
+			word-break: break-word;
+			max-width: 430px;
+		}
+
+		&__text {
+			width: 400px;
+			display: inline-block;
+			line-height: 22.59px;
+			margin: 16px 0 16px 0;
+			font-weight: 500;
+			white-space: pre-line;
+			word-break: normal;
+		}
+		&__text p {
+			display: none;
+		}
+		&__text p:first-child {
+			display: block;
+		}
+
+		&__img {
+			height: 446px !important;
+			object-fit: cover;
+		}
+
+		.btn__link {
+			@include button-link;
+			font-size: 18px;
+			padding: 10px 40px;
+		}
+
+		@media (hover: hover) {
+			.btn__link:hover {
+				@include hover-button;
+			}
+
+			.btn__link:active {
+				@include active-button;
+			}
+		}
+	}
+
+	.mySliderWrapper {
+		position: relative;
+		max-width: 1200px;
+		box-sizing: border-box;
+		display: flex;
+	}
+}
+
+@media screen and (max-width: 1000px) {
+	.excursion__cards {
+		padding-bottom: 90px;
+
+		.card {
+			padding: 40px 0 40px 0;
+			gap: 20px;
+
+			&__img {
+				height: 480px !important;
+				width: 319px;
+				object-fit: cover;
+			}
+
+			&__title {
+				padding: 16px 0 12px 27.5px;
+				max-width: 400px;
+			}
+
+			&__text {
+				line-height: 23px;
+				margin: 32px 0;
+			}
+
+			.btn__link {
+				@include button-link;
+				padding: 8px 40px;
+				font-size: 14px;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 800px) {
+	.excursion__cards {
+		flex-direction: column;
+
+		.mySliderWrapper {
+			width: 100vw;
+		}
+		.slider__card {
+			margin: 0 30px;
+		}
+
+		.card {
+			gap: 20px;
+			flex-direction: column;
+			padding: 0;
+
+			&__hideTitle {
+				display: block;
+				padding: 10px 0 10px 10px;
+				background-color: var(--background-yellow-color);
+				font-size: clamp(14px, 4vw, 24px);
+				font-weight: 600;
+				text-align: center;
+				padding: 10px 0 5px 0;
+				word-break: break-word;
+			}
+
+			&__title {
+				display: none;
+			}
+
+			&__subTitle {
+				flex-direction: column;
+			}
+
+			&__info {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+			}
+
+			&__img {
+				height: 218px !important;
+				width: 100%;
+				object-fit: cover;
+			}
+
+			&__text {
+				width: clamp(320px, 100%, 486px);
+				line-height: 25px;
+				margin: 0 0 16px;
+				text-align: left;
+				letter-spacing: 1px;
+				font-size: 16px;
+			}
+			.btn__link {
+				margin-bottom: 32px;
+			}
+			.mySliderWrapper {
+				width: 100vw;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 360px) {
+	.excursion__cards {
+		padding-bottom: 58px;
+		gap: 0;
+		height: 100%;
+
+		.card {
+			padding: 0;
+			gap: 0;
+			// height: 640px;
+
+			&__hideTitle {
+				display: block;
+				padding: 14px 0px 0px 0px;
+				background-color: var(--background-yellow-color);
+				font-size: 15px;
+				font-weight: 700;
+				text-align: center;
+				height: 38px;
+			}
+
+			.btn__link {
+				margin-bottom: 60px;
+			}
+		}
+	}
+}

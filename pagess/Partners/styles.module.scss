@@ -1,0 +1,145 @@
+.partners {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	max-width: 1750px;
+	gap: 64px;
+	align-items: center;
+	margin: 60px auto 10px auto;
+
+	&__title {
+		font-family: var(--palatino-linotype-font);
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		text-align: center;
+		color: #70a9ff;
+		border-bottom: 2px solid #70a9ff;
+		padding-bottom: 5px;
+	}
+
+	&__subtitle p {
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		font-family: var(--mulish-font);
+		font-size: 24px;
+		font-weight: 500;
+		line-height: 30.12px;
+		text-align: center;
+		max-width: 792px;
+	}
+	&__subtitle ul {
+		display: none;
+	}
+
+	&__list {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+		justify-content: center;
+		list-style: none;
+		margin-bottom: 130px;
+		padding: 0;
+		gap: 40px 25px;
+		max-width: 1200px;
+	}
+
+	&__card {
+		display: flex;
+		flex-direction: column;
+		max-width: 281px;
+	}
+
+	&__cardImage {
+		width: 281px;
+		height: 179px;
+		border-radius: 20px;
+	}
+
+	&__cardTitle {
+		max-width: 281px;
+		font-family: var(--mulish-font);
+		font-size: 15px;
+		font-weight: 500;
+		line-height: 17.57px;
+		text-align: start;
+		margin-top: 15px;
+		word-wrap: break-word;
+	}
+}
+
+@media (max-width: 1300px) {
+	.partners {
+		max-width: 940px;
+		margin: 64px auto 0 auto;
+
+		&__subtitle p {
+			font-size: 18px;
+			line-height: 22.59px;
+			margin-bottom: 15px;
+		}
+
+		&__list {
+			gap: 37px 48px;
+		}
+	}
+}
+
+@media (max-width: 970px) {
+	.partners {
+		align-items: center;
+		max-width: 700px;
+
+		&__list {
+			align-items: center;
+			gap: 32px;
+		}
+
+		&__card {
+			align-items: center;
+			flex-basis: calc(50% - 16px);
+			// max-width: 700px;
+		}
+	}
+}
+
+@media (max-width: 700px) {
+	.partners {
+		margin: 64px auto 0 auto;
+		max-width: 360px;
+		width: 360px;
+		align-items: center;
+		gap: 32px;
+
+		&__subtitle p {
+			font-family: var(--mulish-font);
+			font-size: 14px;
+			font-weight: 500;
+			line-height: 17.57px;
+			text-align: center;
+			max-width: 255px;
+			margin-bottom: 0;
+		}
+
+		&__list {
+			flex-direction: column;
+			margin-bottom: 30px;
+			gap: 33px;
+		}
+
+		&__card {
+			width: 320px;
+		}
+
+		&__cardImage {
+			width: 320px;
+		}
+
+		&__cardTitle {
+			width: 320px;
+			padding-left: 6px;
+			margin-top: 21px;
+		}
+	}
+}

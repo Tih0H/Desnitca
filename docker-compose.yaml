@@ -1,0 +1,11 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile # или просто убери эту строку, если имя по умолчанию
+
+    env_file:
+      - .env
+
+    ports:
+      - '${FRONTEND__PORT}:80'

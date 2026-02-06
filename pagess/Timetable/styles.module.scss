@@ -1,0 +1,123 @@
+@import '../../scss/mixin.module.scss';
+
+.timetable {
+  display: flex;
+	flex-direction: column;
+	justify-content: center;
+  width: 100%;
+	gap: 64px;
+	align-items: center;
+	margin: 64px auto 169px;
+
+  &__title {
+		font-family: var(--palatino-linotype-font);
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		text-align: center;
+		color: #70A9FF;
+		border-bottom: 2px solid #70A9FF;
+		padding-bottom: 3px;
+	}
+
+  &__info {
+    display: flex;
+    width: calc(100% - 2*30px);
+    max-width: 1200px;
+    margin: 0;
+    justify-content: space-between;
+    gap: 25px;
+
+    p {
+      font-family: var(--palatino-linotype-font);
+      font-size: 26px;
+      font-weight: 400;
+      line-height: 35.08px;
+      text-align: left;
+    }
+  }
+
+  &__infoText {
+    font-family: var(--palatino-linotype-font);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 35.08px;
+    text-align: left;
+  }
+
+  &__infoImage {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.906 / 1;
+    object-fit: cover;
+  }
+
+  &__item {
+    margin-bottom: 64px;
+  }
+
+  &__list {
+    max-width: 1200px;
+    width: calc(100% - 2*30px);
+    margin: 0 auto;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width: 1000px) {
+  .timetable{
+    &__info {
+      width: calc(100% - 2*30px);
+      gap: 20px;
+    }
+
+    &__infoImage {
+      max-width: 380px;
+      aspect-ratio: 1.176 / 1;
+    }
+
+    // &__list {
+    //   width: calc(100% - 2*30px);
+    //   margin: 0 auto;
+    // }
+  }
+}
+
+@media screen and (max-width: 599px) {
+  .timetable{
+    gap: 32px;
+
+    &__title {
+      width: calc(100% - 2*45px);
+    }
+
+    &__info {
+      width: calc(100% - 2*20px);
+      flex-direction: column-reverse;
+      gap: 32px;
+
+      p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 22.59px;
+      }
+    }
+
+    &__infoText {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 22.59px;
+    }
+
+    &__infoImage {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.488 / 1;
+      object-fit: cover;
+    }
+
+    &__list {
+      width: calc(100% - 2*20px);
+      margin: 0 auto;
+    }
+  }
+}

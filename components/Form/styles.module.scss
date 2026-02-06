@@ -1,0 +1,305 @@
+@import '../../scss/mixin.module.scss';
+
+.volunteer {
+	max-width: var(--section-content-max-width);
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+
+	&__title {
+		display: inline-block;
+		@include cart-title;
+		margin: 15px 0 65px;
+	}
+
+	.form {
+		display: flex;
+		justify-content: center;
+		padding: 30px 0 21px;
+		margin-bottom: 128px;
+		width: clamp(360px, 94vw, 1200px);
+		background-color: var(--background-light-blue-color);
+		color: var(--background-black-color);
+		font-family: var(--mulish-font);
+
+		&__inner {
+			display: flex;
+			align-items: center;
+			flex-direction: column;
+			max-width: clamp(320px, 100%, 996px);
+		}
+
+		&__error {
+			font-size: 12px;
+			font-weight: 400;
+			color: var(--background-red-color);
+		}
+
+		&__loader {
+			height: 400px;
+		}
+
+		&__title {
+			padding-bottom: 16px;
+			font-size: 32px;
+			font-family: var(--palatino-linotype-font);
+			font-weight: 700;
+		}
+
+		&__question {
+			font-size: 24px;
+			font-weight: 700;
+			padding-bottom: 14px;
+		}
+
+		&__form {
+			display: grid;
+			grid-template-columns: repeat(6, 150px);
+			grid-template-rows: repeat(5, 70px);
+			gap: 4px 22px;
+		}
+
+		&__labelSurname,
+		&__labelName,
+		&__labelPatronymic,
+		&__labelPhone,
+		&__labelEmail,
+		&__labelBtn {
+			display: block;
+			font-size: 14px;
+			font-weight: 500;
+			position: relative;
+
+			span {
+				color: var(--background-red-color);
+			}
+		}
+
+    &__alertSuccess {
+      font-size: 18px;
+			font-weight: 500;
+      padding: 24px 0;
+    }
+
+    &__alertError {
+      font-size: 18px;
+			font-weight: 500;
+      padding: 24px 0;
+      color: var(--background-red-color);
+    }
+
+		&__labelSelect {
+			display: flex;
+			align-items: center;
+			grid-column: 2 / 6;
+			grid-row: 1 / 2;
+			justify-content: center;
+		}
+
+		&__labelSurname,
+		&__labelName,
+		&__labelPatronymic {
+			grid-column: span 2;
+			grid-row: 2/3;
+		}
+
+		&__labelPhone,
+		&__labelEmail {
+			grid-column: span 3;
+			grid-row: 3/4;
+		}
+
+		&__labelCaptcha {
+			grid-row: 4/5;
+			grid-column: span 6;
+			display: flex;
+			justify-content: center;
+		}
+
+		&__labelBtn {
+			grid-column: 3/5;
+			grid-row: 5/6;
+			text-align: center;
+		}
+
+		&__input,
+		&__inputPhone,
+		&__inputEmail {
+			width: 310px;
+			display: block;
+			margin-top: 7px;
+			padding: 14px 0 15px 8px;
+			border-radius: 10px;
+			background-color: var(--background-grey-color);
+			border: none;
+
+			&::placeholder {
+				color: var(--dark-grey-text-color);
+			}
+
+			&:focus {
+				outline: 1px solid var(--background-orange-color);
+			}
+		}
+
+		&__inputPhone,
+		&__inputEmail {
+			width: 480px;
+		}
+
+		&__labelRequired {
+			color: var(--background-red-color);
+		}
+
+		&__inputRequired {
+			&:focus {
+				outline: 1px solid var(--background-red-color);
+			}
+		}
+
+		.btn__link {
+			margin-top: 10px;
+			padding: 10px 40px;
+			font-size: 18px;
+			@include button-link;
+
+			&:hover {
+				@include hover-button;
+			}
+
+			&:active {
+				@include active-button;
+			}
+		}
+
+		.btn__linkForbidden {
+			margin-top: 10px;
+			padding: 10px 40px;
+			border-radius: 20px;
+			font-size: 18px;
+			font-weight: 500;
+			@include disabled-button;
+			border: 1px solid var(--background-black-color);
+		}
+	}
+}
+
+@media screen and (max-width: 1080px) {
+	.volunteer {
+		max-width: 1000px;
+
+		.form {
+			max-width: 940px;
+			padding: 31px 0 30px 0;
+
+			&__title {
+				padding-bottom: 20px;
+			}
+
+			&__question {
+				padding-bottom: 14px;
+			}
+
+			&__form {
+				grid-template-columns: repeat(6, 119px);
+				grid-template-rows: 78px 78px 78px 48px 50px;
+				gap: 5px 14px;
+			}
+
+			&__input {
+				width: 238px;
+			}
+
+			&__inputPhone,
+			&__inputEmail {
+				width: 370px;
+			}
+
+			.btn__link {
+				padding: 8px 40px;
+				font-size: 14px;
+			}
+
+			.btn__linkForbidden {
+				padding: 8px 40px;
+				font-size: 14px;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 840px) {
+	.volunteer {
+		max-width: 100%;
+
+		&__title {
+			margin-bottom: 32px;
+		}
+
+		.form {
+			width: 100%;
+			box-sizing: border-box;
+			padding: 28px 20px 32px;
+
+			&__form {
+				display: grid;
+				grid-template-columns: minmax(320px, 680px);
+				grid-template-rows: 81px 81px 81px 81px 81px 40px 81px;
+				gap: 5px;
+			}
+
+			&__question {
+				padding-bottom: 17px;
+			}
+
+			&__labelSelect {
+				grid-row: 1/2;
+				grid-column: span 1;
+			}
+
+			&__labelSurname {
+				align-items: center;
+				grid-row: 2/3;
+				grid-column: span 1;
+			}
+
+			&__labelName {
+				grid-row: 3/4;
+				grid-column: span 1;
+			}
+
+			&__labelPatronymic {
+				grid-row: 4/5;
+				grid-column: span 1;
+			}
+
+			&__labelPhone {
+				grid-row: 5/6;
+				grid-column: span 1;
+			}
+
+			&__labelEmail {
+				grid-row: 6/7;
+				grid-column: span 1;
+			}
+
+			&__labelCaptcha {
+				grid-row: 7/8;
+				grid-column: span 1;
+			}
+
+			&__labelBtn {
+				grid-row: 8/9;
+				grid-column: span 1;
+			}
+
+			&__input,
+			&__inputPhone,
+			&__inputEmail {
+				width: clamp(311px, 98%, 680px);
+				padding: 14px 0 16px 8px;
+			}
+		}
+	}
+}

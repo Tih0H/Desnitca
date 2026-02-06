@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&display=swap');
+@import '@/scss/mixin.module.scss';
+.commune {
+	max-width: 1200px;
+	margin-left: auto;
+	margin-right: auto;
+	display: flex;
+	flex-direction: column;
+	align-self: center;
+
+	&__title {
+		font-family: Palatino Linotype;
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 43.17px;
+		margin: 32px auto 64px auto;
+		max-width: 1200px;
+		color: #70a9ff;
+		border-bottom: 3px solid #70a9ff;
+	}
+	&__discription {
+		font-family: Mulish;
+		font-size: 18px;
+		font-weight: 400;
+		line-height: 22.59px;
+		text-align: left;
+		max-width: 1200px;
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: 8px;
+		word-break: break-word;
+	}
+	&__adress {
+		font-family: Mulish;
+		font-size: 18px;
+		font-weight: 700;
+		line-height: 22.59px;
+		text-align: left;
+		margin-left: auto;
+		margin-right: auto;
+		width: 1200px;
+		margin-top: 32px;
+	}
+	&__button {
+		width: 229px;
+		height: 45px;
+		margin: 32px auto 260px 0;
+		border-radius: 20px;
+		background: #ffd670;
+		border: none;
+		text-align: center;
+		font-family: Mulish;
+
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	&__button {
+		@include button-link;
+
+		font-size: 18px;
+	}
+
+	&__button:hover {
+		@include hover-button;
+	}
+
+	&__button:active {
+		@include active-button;
+	}
+
+	.mySliderWrapper {
+		display: flex;
+		justify-content: center;
+		position: relative;
+	}
+
+	.mySwiper {
+		max-width: 792px;
+		align-items: center;
+	}
+}
+
+@media screen and (max-width: 1300px) {
+	.commune {
+		max-width: 945px;
+		.mySwiper {
+			max-width: clamp(320px, 95vw, 792px);
+		}
+	}
+}
+
+@media screen and (max-width: 500px) {
+	.commune {
+		max-width: 360px;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+
+		&__title {
+			max-width: 269px;
+			text-align: center;
+			margin: 32px 20px;
+		}
+
+		&__discription {
+			max-width: 318px;
+			text-indent: 7px;
+			line-height: 22.7px;
+			margin-bottom: 10px;
+		}
+
+		&__adress {
+			margin-bottom: 32px;
+			max-width: 318px;
+			padding: 0;
+			align-self: self-start;
+		}
+
+		&__button {
+			margin: 0 auto 130px auto;
+			align-self: center;
+		}
+	}
+}

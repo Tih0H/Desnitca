@@ -1,0 +1,107 @@
+@import '../../../../scss/mixin.module.scss';
+
+.swiper {
+	& > :first-child {
+		justify-content: center;
+	}
+	&__wrapper {
+		position: relative;
+		width: 100%;
+	}
+}
+
+.slide {
+	@include card-style;
+	height: 600px;
+	width: 383px;
+	box-sizing: border-box;
+	padding-bottom: 24px;
+
+	&__loader {
+		height: 700px;
+	}
+
+	&__image {
+		height: 383px;
+		object-fit: cover;
+		border-radius: 0 0 190px 0;
+	}
+
+	&__description {
+		display: flex;
+		flex-basis: auto;
+		width: 100%;
+		gap: 10px;
+		align-items: center;
+		box-sizing: border-box;
+		padding: 0 16px;
+		flex-direction: column;
+		font-family: var(--mulish-font);
+		font-weight: 500;
+		font-size: clamp(18px, 1.5vw, 24px);
+		color: var(--background-black-color);
+	}
+
+	&__date {
+		font-size: 18px;
+		font-weight: 400;
+	}
+
+	&__text {
+		@include hideOverText;
+		// word-break: break-all;
+		height: 90px;
+	}
+
+	&__button {
+		@include button-link;
+		font-size: 18px;
+		padding: 10px 40px;
+	}
+}
+
+//hover
+.slide:hover {
+	@include card-hover;
+
+	&__description {
+		transition: color 0.3s;
+		color: var(--background-white-color);
+	}
+
+	&__button {
+		@include hover-button;
+	}
+}
+
+//active
+.slide__button:active {
+	@include active-button;
+}
+
+@media screen and (max-width: 1240px) {
+	.slide {
+		width: 281px;
+		height: 500px;
+
+		&__image {
+			border-radius: 0 0 150px 0;
+			height: 300px;
+		}
+
+		&__text {
+			height: 70px;
+		}
+	}
+}
+
+@media screen and (max-width: 650px) {
+	.slide {
+		row-gap: 40px;
+		height: 515px;
+
+		&__loader {
+			height: 200px;
+		}
+	}
+}

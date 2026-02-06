@@ -1,0 +1,143 @@
+// style link
+
+@mixin button-link {
+	position: relative;
+	font-family: var(--mulish-font);
+	font-weight: 500;
+	border-radius: 20px;
+	line-height: 140%;
+	text-align: center;
+	border: 1px solid transparent;
+	background-color: var(--background-yellow-color);
+	transition: background 0.3s ease-in;
+	color: var(--background-black-color);
+	cursor: pointer;
+}
+
+@mixin hover-button {
+	transition:
+		background,
+		border 0.3s ease-in-out;
+	border: 1px solid var(--background-black-color);
+	background-color: var(--background-white-color);
+}
+
+@mixin active-button {
+	border: 1px solid transparent;
+	transition: background 0.3s ease-in;
+	background-color: var(--background-orange-color);
+}
+
+@mixin disabled-button {
+	border: 1px solid transparent;
+	transition: background 0.2s ease-in;
+	color: var(--background-gray-color);
+	background-color: var(--background-white-opacity-color);
+	cursor: no-drop;
+}
+
+@mixin hover-link {
+	color: var(--background-white-color);
+	border-bottom: 1px solid var(--background-white-color);
+	transition: all 0.2s ease-in-out;
+}
+
+@mixin active-link {
+	color: var(--background-yellow-color);
+	transition: all 0.2s ease-in-out;
+	border-bottom: 1px solid var(--background-yellow-color);
+}
+
+// style card
+
+@mixin card-hover {
+	box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+	transition: all 0.3s ease-out;
+	background-color: var(--background-blue-color);
+	color: var(--background-white-color);
+}
+
+@mixin card-style {
+	background-color: var(--background-light-blue-color);
+	flex-direction: column;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	cursor: pointer;
+	transition: all 0.2s ease-in;
+}
+
+@mixin cart-title {
+	font-family: var(--palatino-linotype-font);
+	color: var(--background-blue-color);
+	border-bottom: 2px solid var(--background-blue-color);
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 43.17px;
+	text-align: center;
+}
+
+// style person card
+
+@mixin person-information {
+	background-color: var(--background-grey-color);
+	flex-direction: column;
+	gap: 32px;
+	align-items: center;
+	cursor: pointer;
+	transition: background 0.2s ease-in-out;
+	justify-content: center;
+}
+
+@mixin person-background {
+	position: absolute;
+	object-fit: contain;
+
+	z-index: 8;
+	width: 100%;
+	height: 100%;
+	background: url(../public/images/person/yellow-background.svg) no-repeat
+		center;
+}
+
+// style slider
+
+@mixin dote {
+	background-color: var(--background-grey-color);
+	display: inline-block;
+	cursor: pointer;
+	border-radius: 50%;
+	width: 19px;
+	height: 19px;
+	border: none;
+	transition: background 0.3s;
+}
+
+@mixin arrowSlidePagination {
+	border: none;
+	cursor: pointer;
+	width: 15px;
+	height: 15px;
+	object-fit: contain;
+	background-color: transparent;
+	fill: var(--background-yellow-color);
+	color: var(--background-yellow-color);
+	outline: none;
+}
+
+@mixin activeLeftAnimation {
+	animation: Left 0.7s forwards;
+}
+
+@mixin activeRightAnimation {
+	animation: Right 2s forwards;
+}
+
+@mixin hideOverText {
+	overflow: hidden;
+	text-wrap: balance;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}

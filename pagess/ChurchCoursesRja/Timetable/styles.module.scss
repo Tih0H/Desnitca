@@ -1,0 +1,51 @@
+@import '../../../scss/mixin.module.scss';
+
+.timetable {
+	display: flex;
+	flex-direction: column;
+	max-width: 1190px;
+	width: 100%;
+	row-gap: 64px;
+
+	&__loader {
+		height: 600px;
+	}
+
+	&__title {
+		display: flex;
+		justify-content: center;
+	}
+
+	&__title h2 {
+		@include cart-title;
+	}
+
+	&__content {
+		display: flex;
+		flex-direction: column;
+		gap: 64px;
+	}
+}
+
+@media screen and (max-width: 1250px) {
+	.timetable {
+		max-width: calc(100vw - 60px);
+		margin: 0 auto;
+	}
+}
+
+@media screen and (max-width: 669px) {
+	.timetable {
+		max-width: calc(100vw - 40px);
+		margin: 0 auto;
+		row-gap: 35px;
+
+		&__title h2 {
+			border-bottom: none;
+		}
+
+		&__loader {
+			height: 200px;
+		}
+	}
+}

@@ -1,0 +1,28 @@
+.swiper {
+	&__wrapper {
+		max-width: 100%;
+		position: relative;
+	}
+}
+
+.slide {
+	display: flex;
+	justify-content: center;
+	margin: 0 auto;
+
+	&__image {
+		width: 80%;
+		height: 462px;
+		border-radius: 20px;
+		object-fit: contain;
+	}
+}
+
+@media screen and (max-width: 669px) {
+	.slide {
+		&__image {
+			width: 320px;
+			height: 320px;
+		}
+	}
+}

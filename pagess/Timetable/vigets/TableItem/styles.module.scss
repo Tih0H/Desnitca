@@ -1,0 +1,286 @@
+.tableitem {
+	padding: 15px 70px 20px 0;
+	background-color: var(--background-grey-color);
+  font-family: var(--mulish-font);
+
+  &__grid {
+    display: grid;
+    grid-template-rows: repeat(12, 40px);
+  }
+
+	&__row {
+		padding: 0 10px;
+		display: grid;
+    max-width: 697px;
+		grid-template-columns:
+      minmax(8.9%, 60px)
+      minmax(8.9%, 60px)
+      minmax(14.8%, 100px)
+      minmax(20.7%, 140px)
+      minmax(46.7%, 277px);
+		grid-template-rows: 40px;
+		gap: 10px;
+		font-size: 18px;
+	}
+
+	&__weekend {
+		.tableitem__day {
+			color: var(--background-red-color);
+		}
+	}
+
+	&__weekday {
+		background-color: var(--background-light-blue-color);
+
+		.tableitem__day {
+			color: var(--background-blue-color);
+		}
+	}
+
+	&__date {
+		padding: 7px 0 7px 10px;
+		font-weight: 700;
+	}
+
+	&__day {
+		padding: 7px 0 7px 10px;
+		font-weight: 500;
+	}
+
+	&__time {
+		padding: 7px 0 7px 20px;
+		font-weight: 500;
+	}
+
+	&__event {
+		padding: 8.5px 0 8.5px 10px;
+		font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+	}
+
+	&__text {
+		padding: 8.5px 0 8.5px 10px;
+    max-width: 277px;
+		font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+	}
+}
+
+.paginationButtons {
+  margin: 16px 0 0;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+
+  &__buttonWrapper {
+    margin: 0 24px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+
+    &_hidden {
+      display: none;
+    }
+  }
+}
+
+.paginationButton {
+  width: 70px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  background-color: var(--background-light-blue-color);
+  cursor: pointer;
+}
+
+.arrowPrevTimetable {
+  padding: 23px;
+  width: 24px;
+  height: 24px;
+  transform: rotate(180deg);
+}
+
+.arrowNextTimetable {
+  padding: 23px;
+  width: 24px;
+  height: 24px;
+}
+
+.paginationTextTimetable {
+  font-family: var(--mulish-font);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 25.2px;
+  text-align: left;
+}
+
+@media screen and (min-width: 1001px) and (max-width: 1220px) {
+	.tableitem {
+		padding: 15px 0 20px 0;
+
+		&__row {
+      width: calc(100% - 20px);
+			grid-template-columns:
+      minmax(8.9%, 60px)
+      minmax(8.9%, 60px)
+      minmax(14.8%, 100px)
+      minmax(20.7%, 140px)
+      minmax(30%, 200px);
+		}
+	}
+}
+
+@media screen and (min-width: 600px) and (max-width: 1000px) {
+  .tableitem {
+    padding: 16px 0 24px;
+
+    &__row {
+      width: calc(100% - 20px);
+		}
+  }
+  .paginationButtons {
+    margin: 12px 0 0;
+
+    &__buttonWrapper {
+      margin: 0;
+    }
+  }
+}
+
+@media only screen and (max-width: 780px) {
+	.tableitem {
+    &__row {
+      width: calc(100% - 20px);
+			grid-template-columns:
+      minmax(8.9%, 60px)
+      minmax(8.9%, 60px)
+      minmax(14.8%, 100px)
+      minmax(20.7%, 140px)
+      minmax(35%, 250px);
+		}
+
+		&__date {
+			padding: 8px 0 0 0;
+		}
+
+		&__day {
+      text-align: center;
+			padding: 8px 0 0 0;
+		}
+
+		&__time {
+			padding: 8px 0 0 0;
+		}
+
+		&__event {
+			padding: 8px 0 0 0;
+		}
+
+		&__text {
+			padding: 8px 0 0 0;
+		}
+	}
+}
+
+@media only screen and (max-width: 600px) {
+	.tableitem {
+		padding: 0;
+
+    &__grid {
+      grid-template-rows: repeat(auto-fit, 136px);
+      gap: 16px;
+      padding-top: 29px;
+    }
+
+		&__row {
+			grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 50px 43px 43px;
+      gap: 0 10px;
+		}
+
+		&__date {
+			padding: 10px 0 10px 37px;
+			font-size: 24px;
+			grid-column: 1 / 5;
+			grid-row: 1 / 2;
+		}
+
+		&__day {
+      text-align: start;
+			padding: 10px 0 10px 60px;
+			font-size: 24px;
+			font-weight: 700;
+			grid-column: 2 / 5;
+			grid-row: 1 / 2;
+		}
+
+		&__time {
+			padding: 10px 26px 10px 50px;
+			font-size: 24px;
+			font-weight: 700;
+			grid-column: 3 / 4;
+			grid-row: 1 / 2;
+		}
+
+		&__event {
+			padding: 10px 0;
+			grid-column: 1 / 4;
+			grid-row: 2 / 3;
+		}
+
+		&__text {
+			padding: 10px 0px;
+			grid-column: 1 / 4;
+			grid-row: 3 / 4;
+		}
+	}
+}
+
+@media screen and (max-width: 599px) {
+  .paginationButtons {
+    justify-content: center;
+    margin: 21px 0 0;
+
+    &__buttonContainer {
+      display: none;
+    }
+  }
+  .paginationButton {
+    width: 48px;
+    height: 48px;
+  }
+
+  .paginationTextTimetable {
+    font-size: 14px;
+  }
+
+  .arrowPrevTimetable {
+    padding: 12px;
+  }
+
+  .arrowNextTimetable {
+    padding: 12px;
+  }
+}
+
+@media only screen and (max-width: 360px) {
+	.tableitem {
+		.tableitem__li:first-child .tableitem__row {
+			padding-top: 34px;
+		}
+	}
+}
+
+@media only screen and (max-width: 360px) and (-webkit-min-device-pixel-ratio: 2) {
+	.tableitem {
+		.tableitem__li:first-child .tableitem__row {
+			padding-top: 34px;
+		}
+	}
+}

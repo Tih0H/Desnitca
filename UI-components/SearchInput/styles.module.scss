@@ -1,0 +1,77 @@
+.searchForm {
+	display: flex;
+	position: relative;
+	flex-wrap: nowrap;
+	cursor: pointer;
+	width: 100%;
+	height: 32px;
+	justify-content: space-between;
+	column-gap: 20px;
+	font-family: var(--mulish-font);
+
+	&__search {
+		display: flex;
+		position: relative;
+		font-family: inherit;
+		flex-direction: row-reverse;
+		width: 100%;
+		overflow: hidden;
+		background-color: var(--background-white-color);
+		justify-content: space-between;
+		align-items: center;
+		border-radius: var(--border-radius);
+		padding: 8px 16px;
+	}
+
+	&__searchButton {
+		border: none;
+		cursor: pointer;
+		width: 24px;
+		height: 24px;
+		background-size: contain;
+		background: url('../../public/icons/search-icon.svg') no-repeat left;
+	}
+
+	&__text {
+		max-width: 100%;
+		font-family: inherit;
+		height: 32px;
+		font-size: 0.75rem;
+		outline: none;
+		background-color: var(--background-color-button-overlay);
+		border: none;
+		color: var(--color-text-main);
+		cursor: pointer;
+
+		padding: 0 10px;
+		flex-grow: 5;
+		line-height: 1.5;
+	}
+
+	&__error {
+		font-family: inherit;
+		outline: solid var(--background-red-color);
+	}
+}
+
+@media only screen and (max-width: 1000px) {
+	.searchForm {
+		width: 240px;
+	}
+}
+
+@media only screen and (width<= 1000px) {
+	.searchForm {
+		width: 100%;
+	}
+}
+
+@media only screen and (width <= 600px) {
+	.searchForm {
+		width: 100%;
+		height: 40px;
+		&__text {
+			height: 40px;
+		}
+	}
+}
